@@ -4,11 +4,11 @@ An Android app that helps private tutors manage class schedules, attendance, and
 
 ![Today, Students, Move class and Payments screens](screenshots/app.png)
 
-## The problem
+## Why I built it
 
-A private tutor teaches several students on different days and at different times. Keeping it all in a notebook makes it easy to forget a moved class, lose count of classes taught, or miss who has not paid.
+When I was working as a private tutor, I once counted 16 days of classes, but the student's guardian said it was 14. That is when I thought tutors need an easy way to keep their own record.
 
-The app answers four daily questions:
+I started with counting classes, then added the other things a tutor has to keep track of. The app answers four questions:
 
 1. Who do I teach today, and when?
 2. How many classes have I taught each student this month?
@@ -29,6 +29,7 @@ The app answers four daily questions:
 
 | Decision | Why |
 |---|---|
+| A dated attendance calendar for each student | If the count is ever questioned, the tutor can check it day by day |
 | One tap to mark a class taught | It is the action a tutor repeats every day |
 | Free for up to 3 students | A tutor can try every feature before paying |
 | Works offline after sign-in | Tutors move between homes and may lose connection |
